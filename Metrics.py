@@ -116,6 +116,8 @@ class MetricGrapher():
             pl.legend()
             f = f[:2]+'-'+f[3:]
             
+            print('aucs', aucs)
+            
             if show:
                 pl.show()
             else:
